@@ -78,9 +78,9 @@ le résultat transformé.
 - Serveur Flask démarré et accessible sur le réseau local
 
 ### Démarrage
-\`\`\`bash
+```bash
 yarn install
 npx expo start
-\`\`\`
+```
 
 Scanner le QR code avec l'app **Expo Go** (iOS / Android).
